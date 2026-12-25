@@ -1,6 +1,6 @@
 # elizabethkao.github.io
 
-My personal site: https://elizabethkao.github.io
+My portfolio: https://elizabethkao.github.io
 
 Plain HTML, CSS and JavaScript, with no build step.
 
